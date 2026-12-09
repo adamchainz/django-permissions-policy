@@ -7,6 +7,8 @@ Unreleased
 
 * Drop Python 3.10 support.
 
+  `PR #566 <https://github.com/adamchainz/django-permissions-policy/pull/566>`__.
+
 * Update feature list from Chrome and Firefox sources.
 
   New features:
