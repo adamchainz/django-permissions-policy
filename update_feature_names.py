@@ -110,12 +110,11 @@ def update_changelog(
 
     content = changelog_path.read_text()
 
-    pending_header = "Pending\n-------\n"
-    if pending_header not in content:
+    if not re.search(r"^(Unreleased|Pending)\n-+\n", content, re.MULTILINE):
         title_end = re.search(r"=========\nChangelog\n=========\n\n", content)
         assert title_end
         pos = title_end.end()
-        content = content[:pos] + pending_header + "\n" + content[pos:]
+        content = content[:pos] + "Unreleased\n----------\n\n" + content[pos:]
 
     versioned = re.search(r"\n\d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", content)
     assert versioned
