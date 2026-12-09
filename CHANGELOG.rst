@@ -7,6 +7,24 @@ Unreleased
 
 * Drop Python 3.10 support.
 
+* Update feature list from Chrome and Firefox sources.
+
+  New features:
+
+  * ``cross-origin-storage``
+  * ``publickey-credentials-remote-client-data-json``
+  * ``semantic-embedder``
+  * ``unbounded-element``
+
+  Removed features:
+
+  * ``browsing-topics``
+  * ``interest-cohort``
+  * ``shared-storage``
+  * ``shared-storage-select-url``
+
+  `PR #571 <https://github.com/adamchainz/django-permissions-policy/pull/571>`__.
+
 4.34.0 (2026-09-16)
 -------------------
 
